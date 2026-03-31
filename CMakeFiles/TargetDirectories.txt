@@ -1,3 +1,0 @@
-/mnt/c/Users/win11.x64/Desktop/week2_template/build/CMakeFiles/breakout_week2.dir
-/mnt/c/Users/win11.x64/Desktop/week2_template/build/CMakeFiles/edit_cache.dir
-/mnt/c/Users/win11.x64/Desktop/week2_template/build/CMakeFiles/rebuild_cache.dir
